@@ -1,0 +1,102 @@
+style.css
+
+/* Matrix Background Effect */
+body, html {
+  margin: 0;
+  padding: 0;
+  background: #101010;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #eee;
+}
+
+.matrix-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  z-index: 0;
+  pointer-events: none;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+/* Card (form) styling */
+.main-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(0, 255, 0, 0.2);
+  border-radius: 16px;
+  padding: 40px;
+  backdrop-filter: blur(6px);
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.4);
+}
+
+/* Form styling */
+.upload-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.upload-form input[type="file"] {
+  border: 2px dashed #0f0;
+  background-color: #111;
+  color: #0f0;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.upload-form button {
+  background-color: #0f0;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.upload-form button:hover {
+  background-color: #24ff24;
+}
+
+/* Footer */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  background: #111;
+  color: #bbb;
+  font-size: 0.9rem;
+  padding: 10px 0;
+  z-index: 2;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

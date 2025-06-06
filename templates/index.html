@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Animal Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="matrix-bg"></div>
+
+  <div class="main-container">
+    <div class="card">
+      <h1>Animal Detection</h1>
+      <p>Upload Image or Video</p>
+      <form method="post" enctype="multipart/form-data" action="/predict">
+        <input type="file" name="file">
+        <input type="submit" value="Detect">
+      </form>
+
+      {% if result_img %}
+        <h2>Detected Image:</h2>
+        <img src="{{ result_img }}" width="300">
+      {% endif %}
+
+      {% if prediction %}
+        <h2>Prediction:</h2>
+        <p>{{ prediction }}</p>
+      {% endif %}
+
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Animal Detection Project
+  </footer>
+
+  <script src="{{ url_for('static', filename='matrix.js') }}"></script>
+</body>
+</html>
